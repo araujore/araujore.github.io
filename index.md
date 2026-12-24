@@ -5,10 +5,6 @@ page_class: home
 ---
 
 <section class="hero">
-    <h2 class="hero-title">Shaping AI policy at the frontier</h2>
-    <p class="hero-text">
-        Navigating transformative AI will be incredibly challenging—we need the best people cooperating to tackle it. I lead teams, design programs, and do policy research to increase talent working on AI policy and coordination among key actors. I specialize in the international governance of advanced AI.
-    </p>
     <div class="hero-image">
         <img src="images/soren" alt="Black Sun by Søren Solkær">
     </div>
@@ -44,25 +40,6 @@ page_class: home
 </section>
 
 <section>
-    <p style="text-align: center; font-weight: 700; font-size: 22pt; margin-bottom: 32px; letter-spacing: -0.02em;">Other work interests</p>
-
-    <p>
-        <strong>Developing countries and AI:</strong> I co-founded and advise the <a href="https://www.condorinitiative.org">Condor Initiative</a>, an educational nonprofit that elevates talented students from LMIC to work on AI safety and governance. I'm enthusiastic about the role that developing countries can play in global AI policy, and also follow governance developments in regions such as Latin America, Africa, and South/Southeast Asia.
-    </p>
-
-    <p>
-        <strong>Governing emergent technologies:</strong> Besides AI, I've worked on the governance of fields such as bio, nuclear, and space technology. At <a href="https://rethinkpriorities.org">Rethink Priorities</a>, I ran an incubator of nonprofits reducing global risks (of which the Vista Institute and Condor came out). At the <a href="https://law-ai.org">Institute for Law and AI</a>, I analyzed all <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3933683">constitutions</a> ever written on their protection of future generations, and legal mechanisms to improve <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3931256">space governance</a>.
-    </p>
-
-    <div class="hero-image" style="margin-top: 40px;">
-        <img src="images/endeavour" alt="Launch of the Endeavour shuttle">
-    </div>
-    <p class="image-caption">
-        <a href="https://apod.nasa.gov/apod/ap110525.html">Launch of the Endeavour shuttle</a>, NASA (2011)
-    </p>
-</section>
-
-<section>
     <p style="text-align: center; font-weight: 700; font-size: 22pt; margin-bottom: 32px; letter-spacing: -0.02em;">About me</p>
 
     <p>
@@ -74,9 +51,9 @@ page_class: home
     </p>
 
     <div class="hero-image" style="margin-top: 40px;">
-        <img src="images/monet" alt="Impression, Sunrise by Monet">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Caspar_David_Friedrich_-_Der_M%C3%B6nch_am_Meer_-_Google_Art_Project.jpg/1280px-Caspar_David_Friedrich_-_Der_M%C3%B6nch_am_Meer_-_Google_Art_Project.jpg" alt="The Monk by the Sea by Friedrich">
     </div>
     <p class="image-caption">
-        <a href="https://en.wikipedia.org/wiki/Impression,_Sunrise">Impression, Sunrise</a>, Monet (1872)
+        <a href="https://en.wikipedia.org/wiki/The_Monk_by_the_Sea">The Monk by the Sea</a>, Friedrich (1808-1810)
     </p>
 </section>
